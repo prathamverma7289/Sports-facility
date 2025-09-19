@@ -1,0 +1,50 @@
+{
+  "expo": {
+    "name": "KRIDA AI Mobile",
+    "slug": "krida-ai-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#FFFFFF"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow KRIDA AI to access your camera to record sports assessments."
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Allow KRIDA AI to save recorded videos to your photo library.",
+          "savePhotosPermission": "Allow KRIDA AI to save recorded videos to your photo library.",
+          "isAccessMediaLocationEnabled": true
+        }
+      ]
+    ]
+  }
+}
+
+
+
+
